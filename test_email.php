@@ -28,7 +28,7 @@ $mail->SMTPSecure = 'tls';
 $mail->Port = 587;
 
 $mail->setFrom(
-'YOUR_GMAIL@gmail.com',
+'maintenancetracker2026@gmail.com',
 'Maintenance Tracker'
 );
 
